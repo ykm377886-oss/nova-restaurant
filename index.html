@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA | Modern Japanese Cuisine &amp; Omakase</title>
+  <meta name="description" content="Nova Restaurant offers contemporary Japanese cuisine, Edomae omakase, and binchotan robatayaki crafted around seasonal shun ingredients." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nova Restaurant Home">
+        <span class="brand-seal" aria-hidden="true">乃</span>
+        <span class="brand-text">
+          <span class="brand-name">NOVA</span>
+          <span class="brand-sub" data-i18n="brandSub">ノヴァ・現代日本料理</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#philosophy" data-i18n="navPhilosophy">Philosophy</a>
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#atmosphere" data-i18n="navAtmosphere">Atmosphere</a>
+        <a href="#embed-studio" class="dev-only" data-i18n="navEmbed" hidden>HTML Embed</a>
+        <a href="#reservations" data-i18n="navVisit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">简体</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+
+        <a href="#reservations" class="btn btn-outline btn-sm booking-only" data-i18n="navReserveBtn">Reserve a Seat</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#philosophy" data-i18n="navPhilosophy">Philosophy</a>
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#atmosphere" data-i18n="navAtmosphere">Atmosphere</a>
+        <a href="#embed-studio" class="dev-only" data-i18n="navEmbed" hidden>HTML Embed</a>
+        <a href="#reservations" class="booking-only" data-i18n="navReserveBtn">Reserve a Seat</a>
+      </nav>
+      <div class="mobile-lang-row">
+        <span class="mobile-lang-label" data-i18n="langLabel">Language</span>
+        <div class="lang-switcher" role="group" aria-label="Mobile language selector">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">简体</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="assets/hero-omakase.jpg" alt="Nova Restaurant hinoki cypress omakase counter with handmade stoneware and seasonal Japanese plates" data-i18n-alt="heroImgAlt" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker">
+          <span class="jp-vertical" aria-hidden="true" data-i18n="heroSeal">旬の味・和食</span>
+          <span class="kicker-label" data-i18n="heroKicker">Contemporary Japanese Dining &amp; Omakase</span>
+        </div>
+
+        <h1 data-i18n-html="heroTitle">Where Quiet Fire<br />Meets Seasonal Craft.</h1>
+
+        <p class="hero-lead" data-i18n-html="heroLead">
+          At <strong>Nova Restaurant</strong>, classical Edomae technique and Kyoto <em>kaiseki</em> sensibility meet white-oak <em>binchotan</em> hearth cooking—celebrating peak-season seafood, aged dashi, and thoughtful hospitality.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#reservations" class="btn btn-primary booking-only" data-i18n="heroCtaBook">Book Omakase</a>
+          <a href="#menu" class="btn btn-ghost" data-i18n="heroCtaMenu">Explore the Menu</a>
+          <a href="#embed-studio" class="btn btn-ghost dev-only" data-i18n="heroCtaEmbed" hidden>Open HTML Embed</a>
+        </div>
+
+        <dl class="hero-facts">
+          <div>
+            <dt data-i18n="factSeatingsLabel">Seatings</dt>
+            <dd data-i18n="factSeatingsVal">Tue–Sun · 5:30 PM &amp; 8:15 PM</dd>
+          </div>
+          <div>
+            <dt data-i18n="factExperienceLabel">Experience</dt>
+            <dd data-i18n="factExperienceVal">10-Seat Hinoki Counter &amp; Dining Room</dd>
+          </div>
+          <div>
+            <dt data-i18n="factAddressLabel">Address</dt>
+            <dd data-i18n="factAddressVal">418 Mercer Alley, Arts District</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container grid-2">
+        <div class="philosophy-media reveal">
+          <figure class="framed-figure">
+            <img src="assets/signature-nigiri.jpg" alt="Close-up of Edomae otoro and Hokkaido uni nigiri on dark kintsugi ceramic" data-i18n-alt="philImgAlt" loading="lazy" />
+            <figcaption>
+              <span data-i18n="philCaptionTitle">Edomae Progression</span>
+              <span data-i18n="philCaptionSub">Dry-aged Hon-Maguro &amp; Bafun Uni</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="philosophy-copy reveal">
+          <span class="eyebrow" data-i18n="philEyebrow">01 · Culinary Philosophy · 料理哲学</span>
+          <h2 data-i18n-html="philTitle">Guided by <em>Shun</em>—the fleeting peak of each season.</h2>
+          <p data-i18n-html="philP1">
+            Every evening at Nova begins before dawn at coastal fish auctions and local heirloom farms. Rather than heavy sauces, we rely on aged red vinegar <em>akazu</em> shari, slow-steeped Rishiri kombu dashi, and patient dry-aging to coax quiet depth from pure ingredients.
+          </p>
+          <p data-i18n="philP2">
+            Our dining room pairs charred cedar and pale hinoki wood with handcrafted Bizen and Shigaraki ceramics, creating a calm sanctuary where guests watch each course come together inches from the hearth.
+          </p>
+
+          <div class="pillars">
+            <article class="pillar">
+              <h3 data-i18n="pillar1Title">旬 · Shun</h3>
+              <p data-i18n="pillar1Desc">Micro-seasonal menus shifting every three weeks with wild line-caught fish and mountain sansai.</p>
+            </article>
+            <article class="pillar">
+              <h3 data-i18n="pillar2Title">備長炭 · Binchotan</h3>
+              <p data-i18n="pillar2Desc">Smokeless Kishu white oak charcoal sears A5 Miyazaki wagyu and black cod to crisp delicacy.</p>
+            </article>
+            <article class="pillar">
+              <h3 data-i18n="pillar3Title">江戸前 · Edomae</h3>
+              <p data-i18n="pillar3Desc">Traditional kombu-jime curing and temperature-calibrated shari served piece by piece.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow" data-i18n="menuEyebrow">02 · Seasonal Offerings · お品書き</span>
+            <h2 data-i18n="menuTitle">The Evening Menu</h2>
+          </div>
+          <p class="section-note" data-i18n="menuNote">
+            Choose the twelve-course counter omakase or compose an evening from our sushi bar, binchotan robata, and artisanal sake cellar.
+          </p>
+        </header>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn is-active" role="tab" aria-selected="true" data-category="omakase" data-i18n="tabOmakase">Omakase Tasting</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="sushi" data-i18n="tabSushi">Edomae Nigiri &amp; Sashimi</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="robata" data-i18n="tabRobata">Robata &amp; Kaiseki</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="drinks" data-i18n="tabDrinks">Sake &amp; Uji Tea</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmosphere Section -->
+    <section class="section atmosphere" id="atmosphere">
+      <div class="container grid-2 reverse-mobile">
+        <div class="atmosphere-copy reveal">
+          <span class="eyebrow" data-i18n="atmEyebrow">03 · Space &amp; Hospitality · 空間</span>
+          <h2 data-i18n="atmTitle">Intimate Spaces Shaped by Shadow &amp; Warm Timber.</h2>
+          <p data-i18n-html="atmLead">
+            Designed around Japanese principles of <em>ma</em> (intentional negative space), Nova seats forty guests across three distinct settings—each tuned for unhurried conversation and sensory focus.
+          </p>
+
+          <ul class="space-list">
+            <li>
+              <strong data-i18n="space1Title">The Hinoki Counter</strong>
+              <span data-i18n="space1Desc">10 seats · Chef-guided 12-course omakase progression</span>
+            </li>
+            <li>
+              <strong data-i18n="space2Title">Main Dining Hall</strong>
+              <span data-i18n="space2Desc">22 seats · À la carte kaiseki, robata &amp; sommelier pairings</span>
+            </li>
+            <li>
+              <strong data-i18n="space3Title">Kiri Private Salon</strong>
+              <span data-i18n="space3Desc">Up to 8 guests · Acoustic cedar screens &amp; bespoke tasting menu</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="atmosphere-media reveal">
+          <figure class="framed-figure">
+            <img src="assets/dining-interior.jpg" alt="Minimalist contemporary Japanese dining room with slatted wood, paper lantern glow, and ikebana" data-i18n-alt="atmImgAlt" loading="lazy" />
+            <figcaption>
+              <span data-i18n="atmCaptionTitle">Main Dining Room</span>
+              <span data-i18n="atmCaptionSub">Shoji light, charred cedar &amp; seasonal ikebana</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom HTML Embed Section (Displays HTML published from Developer Studio or pasted directly into #staticHtmlSlot) -->
+    <section class="section custom-embed-section" id="custom-html-slot" hidden>
+      <div class="container">
+        <div class="custom-embed-devbar dev-only" hidden>
+          <span class="eyebrow" data-i18n="siteSlotEyebrow">Live Embedded Section on Website</span>
+          <div class="custom-embed-devactions">
+            <a href="#embed-studio" class="btn btn-ghost btn-sm" data-i18n="editSlotBtn">Edit in HTML Studio</a>
+            <button type="button" class="btn btn-outline btn-sm" id="unpublishSiteEmbedBtn" data-i18n="unpublishBtn">Remove from Website</button>
+          </div>
+        </div>
+
+        <!-- PASTE STATIC HTML BELOW TO EMBED DIRECTLY INTO THIS WEBSITE -->
+        <div id="staticHtmlSlot" class="static-html-slot"></div>
+
+        <!-- Dynamic HTML published from Developer HTML Embed Studio -->
+        <div id="siteDirectHost" class="site-direct-host" hidden></div>
+        <iframe
+          id="sitePublishedFrame"
+          class="site-published-frame"
+          title="Nova Restaurant Embedded Content"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+          hidden
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Interactive HTML Embed Studio (Developer Only) -->
+    <section class="section embed-section dev-only" id="embed-studio" hidden>
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <div class="dev-badge-row">
+              <span class="eyebrow" data-i18n="embedEyebrow">04 · Developer Workspace · 開発者ツール</span>
+              <span class="dev-pill" data-i18n="devBadge">Developer Only</span>
+            </div>
+            <h2 data-i18n="embedTitle">Embed Custom HTML &amp; Share Nova Anywhere</h2>
+          </div>
+          <div class="embed-header-side">
+            <p class="section-note" data-i18n="embedNote">
+              Paste custom HTML/CSS—such as a reservation widget, interactive map, chef announcement, or promo card—to render it live inside Nova's sandboxed embed frame, or copy Nova's standalone HTML widget.
+            </p>
+            <button type="button" class="btn btn-ghost btn-sm" id="exitDevBtn" data-i18n="exitDevBtn">Lock Developer Mode</button>
+          </div>
+        </header>
+
+        <!-- Developer Site Configuration Bar -->
+        <div class="dev-controls-bar" role="region" aria-label="Developer site controls">
+          <label class="checkbox-control">
+            <input type="checkbox" id="hideBookingToggle" />
+            <span data-i18n="hideBookingLabel">Hide built-in booking function</span>
+          </label>
+          <div class="dev-theme-control">
+            <span class="dev-control-label" data-i18n="baseThemeLabel">Base Colour</span>
+            <div class="viewport-switch" role="group" aria-label="Base colour theme">
+              <button type="button" class="chip-btn is-active" data-theme="light" data-i18n="themeLightBtn">Light (Washi)</button>
+              <button type="button" class="chip-btn" data-theme="dark" data-i18n="themeDarkBtn">Dark (Sumi)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="embed-workspace">
+          <!-- Left: HTML Code Editor -->
+          <div class="embed-panel editor-panel">
+            <div class="panel-topbar">
+              <div class="panel-title">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="editorTitle">HTML Embed Input</span>
+              </div>
+              <div class="preset-group" aria-label="HTML presets">
+                <button type="button" class="chip-btn is-active" data-preset="kaiseki" data-i18n="presetKaiseki">Seasonal Banner</button>
+                <button type="button" class="chip-btn" data-preset="hours" data-i18n="presetHours">Chef Note &amp; Hours</button>
+                <button type="button" class="chip-btn" data-preset="widget" data-i18n="presetWidget">External Widget</button>
+                <button type="button" class="chip-btn" data-preset="blank" data-i18n="presetBlank">Blank</button>
+              </div>
+            </div>
+
+            <label class="sr-only" for="htmlEmbedInput" data-i18n="editorAriaLabel">HTML code to embed</label>
+            <textarea
+              id="htmlEmbedInput"
+              class="code-editor"
+              spellcheck="false"
+              rows="14"
+              placeholder="Paste any HTML, inline CSS, or embed snippet here..."
+            ></textarea>
+
+            <div class="editor-toolbar">
+              <div class="toolbar-left">
+                <label class="checkbox-control">
+                  <input type="checkbox" id="directEmbedToggle" />
+                  <span data-i18n="directModeLabel">Direct widget mode (for external &lt;script&gt; embeds)</span>
+                </label>
+                <label class="checkbox-control" id="allowScriptsWrap">
+                  <input type="checkbox" id="allowScriptsToggle" checked />
+                  <span data-i18n="allowScriptsLabel">Allow scripts inside sandbox</span>
+                </label>
+                <span class="byte-count" id="embedByteCount">0 chars</span>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="resetEmbedBtn" data-i18n="resetBtn">Reset</button>
+                <button type="button" class="btn btn-outline btn-sm" id="saveEmbedBtn" data-i18n="saveBtn">Save</button>
+                <button type="button" class="btn btn-outline btn-sm" id="publishToSiteBtn" data-i18n="publishBtn">Embed on Website</button>
+                <button type="button" class="btn btn-primary btn-sm" id="renderEmbedBtn" data-i18n="renderBtn">Render HTML</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Sandboxed Preview -->
+          <div class="embed-panel preview-panel">
+            <div class="panel-topbar">
+              <div class="panel-title">
+                <span data-i18n="previewTitle">Live Embedded Output</span>
+                <span class="sandbox-badge" id="sandboxBadge">sandbox="allow-scripts"</span>
+              </div>
+              <div class="viewport-switch" role="group" aria-label="Preview width">
+                <button type="button" class="chip-btn is-active" data-width="100%" data-i18n="widthFull">Full</button>
+                <button type="button" class="chip-btn" data-width="420px" data-i18n="widthCard">Card</button>
+              </div>
+            </div>
+
+            <div class="preview-stage" id="previewStage">
+              <div id="directPreviewHost" class="direct-preview-host" hidden></div>
+              <iframe
+                id="htmlEmbedFrame"
+                title="Live HTML Embed Preview"
+                sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+              ></iframe>
+            </div>
+
+            <div class="preview-status" id="embedStatus" aria-live="polite">
+              Ready — live preview updates as you edit or click Render HTML.
+            </div>
+          </div>
+        </div>
+
+        <!-- Exportable Nova Restaurant Embed Snippet -->
+        <div class="share-embed-card">
+          <div class="share-embed-info">
+            <span class="eyebrow" data-i18n="portableEyebrow">Portable HTML Snippet</span>
+            <h3 data-i18n="portableTitle">Embed Nova Restaurant on Another Website</h3>
+            <p data-i18n="portableDesc">
+              Copy this self-contained HTML block to embed a styled Nova Restaurant introduction card (with Japanese cuisine highlights, hours, and booking link) onto any blog, portfolio, or CMS page.
+            </p>
+            <div class="share-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="copyNovaEmbedBtn" data-i18n="copyEmbedBtn">Copy Embed HTML</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="loadNovaEmbedBtn" data-i18n="loadEmbedBtn">Test in Live Studio Above</button>
+            </div>
+          </div>
+          <pre class="code-snippet" id="novaEmbedSnippet" aria-label="Embeddable HTML code for Nova Restaurant"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations & Visit -->
+    <section class="section reservations" id="reservations">
+      <div class="container grid-2">
+        <div class="visit-info reveal">
+          <span class="eyebrow" data-i18n="resEyebrow">04 · Reservations &amp; Hours · ご予約</span>
+          <h2 data-i18n="resTitle">Reserve Your Evening at Nova.</h2>
+          <p data-i18n="resLead">
+            Omakase counter seatings open on the first of each month at 10:00 AM. Walk-ins are warmly welcomed at our six-seat sake bar as space permits.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <h3 data-i18n="hoursHeading">Hours</h3>
+              <p data-i18n-html="hoursBody">Tuesday – Sunday<br />5:30 PM – 10:30 PM<br /><span class="muted">Closed Mondays</span></p>
+            </div>
+            <div class="info-card">
+              <h3 data-i18n="locationHeading">Location</h3>
+              <p data-i18n-html="locationBody">418 Mercer Alley<br />Arts District<br /><span class="muted">Valet behind cedar courtyard</span></p>
+            </div>
+            <div class="info-card">
+              <h3 data-i18n="contactHeading">Contact</h3>
+              <p data-i18n-html="contactBody">concierge@novajapanese.example<br />(555) 248-9014<br /><span class="muted">Private events up to 8 guests</span></p>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-form reveal booking-only" id="reservationForm" novalidate>
+          <h3 data-i18n="formTitle">Request a Table</h3>
+          <div class="form-row">
+            <div class="field">
+              <label for="guestName" data-i18n="labelName">Full Name</label>
+              <input id="guestName" name="guestName" type="text" required placeholder="Kenji Takahashi" data-i18n-placeholder="placeholderName" />
+            </div>
+            <div class="field">
+              <label for="guestEmail" data-i18n="labelEmail">Email</label>
+              <input id="guestEmail" name="guestEmail" type="email" required placeholder="you@example.com" data-i18n-placeholder="placeholderEmail" />
+            </div>
+          </div>
+
+          <div class="form-row triple">
+            <div class="field">
+              <label for="resDate" data-i18n="labelDate">Date</label>
+              <input id="resDate" name="resDate" type="date" required />
+            </div>
+            <div class="field">
+              <label for="resTime" data-i18n="labelTime">Seating</label>
+              <select id="resTime" name="resTime">
+                <option value="5:30 PM">5:30 PM</option>
+                <option value="6:45 PM">6:45 PM</option>
+                <option value="8:15 PM">8:15 PM</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="resGuests" data-i18n="labelGuests">Guests</label>
+              <select id="resGuests" name="resGuests">
+                <option value="1" data-i18n="guestOpt1">1 Guest</option>
+                <option value="2" selected data-i18n="guestOpt2">2 Guests</option>
+                <option value="4" data-i18n="guestOpt4">4 Guests</option>
+                <option value="6" data-i18n="guestOpt6">6 Guests</option>
+                <option value="8" data-i18n="guestOpt8">8 Guests (Private)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="resExperience" data-i18n="labelExperience">Dining Experience</label>
+            <select id="resExperience" name="resExperience">
+              <option value="omakase" data-i18n="expOptOmakase">12-Course Hinoki Omakase (¥28,000 / guest)</option>
+              <option value="alacarte" data-i18n="expOptAlaCarte">Main Dining Room · Kaiseki &amp; Robata</option>
+              <option value="private" data-i18n="expOptPrivate">Kiri Private Salon (6–8 Guests)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="resNotes" data-i18n="labelNotes">Dietary Notes or Occasion</label>
+            <textarea id="resNotes" name="resNotes" rows="3" placeholder="Allergies, shellfish restrictions, or celebration details..." data-i18n-placeholder="placeholderNotes"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="submitBtn">Request Reservation</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Developer Access Modal -->
+  <div class="modal-backdrop" id="devModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="devModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" data-i18n="devModalEyebrow">Developer Access</span>
+          <h3 id="devModalTitle" data-i18n="devModalTitle">Unlock HTML Embed Studio</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeDevModalBtn" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-desc" data-i18n="devModalDesc">
+        The HTML Embed Studio is restricted to developers. Enter the developer access key to unlock custom HTML embedding and portable widget export.
+      </p>
+      <form id="devUnlockForm" novalidate>
+        <div class="field">
+          <label for="devKeyInput" data-i18n="devKeyLabel">Developer Key</label>
+          <input id="devKeyInput" type="password" autocomplete="off" placeholder="nova-dev" />
+        </div>
+        <p class="modal-hint" data-i18n="devKeyHint">Default key: nova-dev (or open with ?dev=1)</p>
+        <p class="form-feedback is-error" id="devModalError" role="alert"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="cancelDevModalBtn" data-i18n="cancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm" data-i18n="unlockBtn">Unlock Studio</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-seal" aria-hidden="true">乃</span>
+        <div>
+          <strong data-i18n="footerBrand">NOVA RESTAURANT</strong>
+          <p data-i18n="footerTagline">Contemporary Japanese Cuisine · Edomae Omakase · Binchotan</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#philosophy" data-i18n="navPhilosophy">Philosophy</a>
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#atmosphere" data-i18n="navAtmosphere">Atmosphere</a>
+        <a href="#embed-studio" class="dev-only" data-i18n="navEmbed" hidden>HTML Embed</a>
+        <a href="#reservations" class="booking-only" data-i18n="footerResLink">Reservations</a>
+      </div>
+
+      <div class="footer-meta">
+        <p class="footer-copy">
+          &copy; <span id="yearNow">2026</span> <span data-i18n="footerCopy">Nova Restaurant. Crafted with omotenashi.</span>
+        </p>
+        <button type="button" class="dev-trigger" id="devModeBtn" data-i18n="devTriggerLocked">Developer Mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
